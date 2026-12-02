@@ -40,7 +40,6 @@ def page(t):
 <div class="txt">
   <h1>jamie</h1>
   <p>vex 96Z ctrl z <span>· formerly 9568Z</span></p>
-  <p>ranked first at vex worlds in 2025 and 2026</p>
 </div>"""
 
 out = pathlib.Path(sys.argv[1]).resolve()
