@@ -54,3 +54,15 @@ Shrink exports before committing (GitHub rejects files over 100 MB):
 ```bash
 npx @gltf-transform/cli optimize robot.glb robot-web.glb --compress draco --texture-compress webp
 ```
+
+## Link preview image
+
+`assets/og.png` is a 1200×630 screenshot of the hero. Regenerate after changing the art:
+
+```bash
+"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new --hide-scrollbars --window-size=1200,630 --virtual-time-budget=4000 --screenshot="$PWD/assets/og.png" "file://$PWD/index.html"
+```
+
+## Analytics
+
+Page views go to GoatCounter at https://jam1ez.goatcounter.com (no cookies).
